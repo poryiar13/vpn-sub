@@ -1,7 +1,7 @@
 pages_fetched: 2
 messages_scanned: 40
-configs_scanned: 259
-country_hits: {'NL': 23, 'PL': 2, 'RU': 20, 'FR': 10, 'IT': 4, 'FI': 10}
+configs_scanned: 272
+country_hits: {'NL': 23, 'FR': 12, 'FI': 13, 'RU': 21, 'PL': 2, 'IT': 4}
 domain_found: 20
 ip_found: 10
 
